@@ -16,7 +16,6 @@
   "engines": {
     "vscode": "^1.100.0"
   },
-  "packageManager": "yarn@4.12.0",
   "activationEvents": [
     "onLanguage:markdown"
   ],
@@ -47,7 +46,7 @@
     }
   },
   "scripts": {
-    "vscode:prepublish": "yarn compile",
+    "vscode:prepublish": "npm run compile",
     "compile": "tsc -b",
     "watch": "tsc -b -w",
     "test": "sh ./scripts/e2e.sh",

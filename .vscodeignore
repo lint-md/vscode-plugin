@@ -2,7 +2,6 @@
 **/*.ts
 **/*.map
 .gitignore
-.yarnrc.yml
 .yarn/
 .codegraph/
 **/tsconfig.json
