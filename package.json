@@ -16,6 +16,7 @@
   "engines": {
     "vscode": "^1.100.0"
   },
+  "packageManager": "yarn@4.12.0",
   "activationEvents": [
     "onLanguage:markdown"
   ],
@@ -31,7 +32,7 @@
           "default": 100,
           "description": "Controls the maximum number of problems produced by the server."
         },
-        "languageServerExample.trace.server": {
+        "mdlint.trace.server": {
           "scope": "window",
           "type": "string",
           "enum": [
@@ -46,7 +47,7 @@
     }
   },
   "scripts": {
-    "vscode:prepublish": "npm run compile",
+    "vscode:prepublish": "yarn compile",
     "compile": "tsc -b",
     "watch": "tsc -b -w",
     "test": "sh ./scripts/e2e.sh",

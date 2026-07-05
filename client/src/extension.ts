@@ -28,7 +28,7 @@ export function activate(context: ExtensionContext) {
   let clientOptions: LanguageClientOptions = {
     documentSelector: [{ scheme: 'file', language: 'markdown' }],
     synchronize: {
-      fileEvents: workspace.createFileSystemWatcher('**/.clientrc')
+      fileEvents: workspace.createFileSystemWatcher('**/mdlint.json')
     }
   }
 
