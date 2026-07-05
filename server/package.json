@@ -1,5 +1,5 @@
 {
-  "engines": {
-    "node": "*"
-  }
+	"engines": {
+		"node": ">=18"
+	}
 }

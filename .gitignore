@@ -1,4 +1,8 @@
+package-lock.json
 out
 node_modules
 client/server
 .vscode-test
+*.tsbuildinfo
+.yarn
+.codegraph/

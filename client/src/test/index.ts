@@ -1,14 +1,11 @@
-/* --------------------------------------------------------------------------------------------
- * Copyright (c) Microsoft Corporation. All rights reserved.
- * Licensed under the MIT License. See License.txt in the project root for license information.
- * ------------------------------------------------------------------------------------------ */
+const MochaClass = require('mocha') || require('mocha/lib/mocha');
 
-import * as testRunner from 'vscode/lib/testrunner';
+const config: any = {
+	ui: 'bdd',
+	useColors: true,
+	timeout: 100000
+};
 
-testRunner.configure({
-    ui: 'bdd',
-    useColors: true,
-    timeout: 100000
-});
+MochaClass.configure(config);
 
-module.exports = testRunner;
+module.exports = MochaClass;

@@ -1,9 +1,5 @@
 {
 	"engines": {
-		"vscode": "^1.23.0"
-	},
-	"scripts": {
-		"update-vscode": "vscode-install",
-		"postinstall": "vscode-install"
+		"vscode": "^1.100.0"
 	}
 }
