@@ -36,7 +36,8 @@ function loadRulesConfigFromUri(folderUri: string): Record<string, any> {
   try {
     const filePath = path.join(uriToFsPath(folderUri), 'mdlint.json')
     if (fs.existsSync(filePath)) {
-      return require(filePath).rules || {}
+      const raw = fs.readFileSync(filePath, 'utf8')
+      return JSON.parse(raw).rules || {}
     }
   } catch {
     // ignore parse errors
@@ -63,7 +64,10 @@ async function getRulesConfigForDocument(docUri: string): Promise<Record<string,
   let bestLen = 0
   for (const folder of folders) {
     const folderPath = uriToFsPath(folder.uri)
-    if (docPath.startsWith(folderPath) && folderPath.length > bestLen) {
+    if (
+      (docPath === folderPath || docPath.startsWith(folderPath + path.sep)) &&
+      folderPath.length > bestLen
+    ) {
       bestFolder = folder
       bestLen = folderPath.length
     }
